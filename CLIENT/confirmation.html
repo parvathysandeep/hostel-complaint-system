@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Complaint Submitted - HostelCare</title>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 500, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+  </head>
+
+  <body class="bg-background-light dark:bg-background-dark text-[#0d121b] dark:text-white font-display antialiased">
+    <div class="relative flex min-h-screen flex-col overflow-x-hidden">
+      <!-- HEADER -->
+      <header
+        class="sticky top-0 z-50 w-full border-b border-solid border-[#e7ebf3] dark:border-[#2a3447]
+        bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-6 md:px-20 lg:px-40 py-4"
+      >
+        <div class="flex items-center justify-between">
+          <a href="index.html" class="flex items-center gap-3">
+            <div class="text-primary">
+              <span class="material-symbols-outlined text-3xl">apartment</span>
+            </div>
+            <h2 class="text-[#0d121b] dark:text-white text-xl font-bold leading-tight tracking-tight">
+              HostelCare
+            </h2>
+          </a>
+
+          <a
+            href="complaint_form.html"
+            class="text-[#4c669a] dark:text-[#a1b3d1] hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium"
+          >
+            Submit Another
+          </a>
+        </div>
+      </header>
+
+      <!-- MAIN -->
+      <main class="flex-1 px-6 md:px-20 lg:px-40 py-16">
+        <div class="max-w-[900px] mx-auto">
+          <div class="rounded-3xl bg-white dark:bg-[#1e273a] border border-[#e7ebf3] dark:border-[#2a3447] shadow-sm p-10">
+            <div class="flex flex-col items-center text-center gap-4">
+              <div class="size-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-4xl">task_alt</span>
+              </div>
+
+              <h1 class="text-3xl md:text-4xl font-black tracking-tight">
+                Complaint Submitted Successfully!
+              </h1>
+
+              <p class="text-[#4c669a] dark:text-[#a1b3d1] text-base md:text-lg max-w-[650px] leading-relaxed">
+                Your complaint has been received by the system. Below are the details submitted.
+              </p>
+            </div>
+
+            <!-- DETAILS -->
+            <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="p-6 rounded-2xl bg-[#f6f6f8] dark:bg-[#101622] border border-[#e7ebf3] dark:border-[#2a3447]">
+                <p class="text-sm text-[#4c669a] dark:text-[#a1b3d1]">Room Number</p>
+                <p id="roomOut" class="text-xl font-bold mt-1">-</p>
+              </div>
+
+              <div class="p-6 rounded-2xl bg-[#f6f6f8] dark:bg-[#101622] border border-[#e7ebf3] dark:border-[#2a3447]">
+                <p class="text-sm text-[#4c669a] dark:text-[#a1b3d1]">Category</p>
+                <p id="categoryOut" class="text-xl font-bold mt-1">-</p>
+              </div>
+
+              <div class="md:col-span-2 p-6 rounded-2xl bg-[#f6f6f8] dark:bg-[#101622] border border-[#e7ebf3] dark:border-[#2a3447]">
+                <p class="text-sm text-[#4c669a] dark:text-[#a1b3d1]">Description</p>
+                <p id="descOut" class="text-base mt-2 leading-relaxed">-</p>
+              </div>
+
+              <div class="md:col-span-2 p-6 rounded-2xl border border-green-200 bg-green-50 text-green-700">
+                <p class="text-sm font-semibold">Server Response</p>
+                <p id="serverMsg" class="text-base mt-1">-</p>
+              </div>
+            </div>
+
+            <!-- ACTIONS -->
+            <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+              <a
+                href="complaint_form.html"
+                class="flex min-w-[220px] items-center justify-center rounded-xl h-12 px-6
+                bg-primary text-white font-bold shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all active:scale-95"
+              >
+                <span class="material-symbols-outlined mr-2">add_circle</span>
+                Submit Another Complaint
+              </a>
+
+              <a
+                href="index.html"
+                class="flex min-w-[170px] items-center justify-center rounded-xl h-12 px-6
+                bg-[#e7ebf3] dark:bg-[#253047] text-[#0d121b] dark:text-white font-bold hover:opacity-90 transition-all"
+              >
+                <span class="material-symbols-outlined mr-2">home</span>
+                Back to Home
+              </a>
+            </div>
+          </div>
+
+          <p class="text-center text-[#4c669a] dark:text-[#a1b3d1] text-sm mt-8">
+            If the complaint is urgent, please inform the hostel staff directly.
+          </p>
+        </div>
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="px-6 md:px-20 lg:px-40 py-10 bg-white dark:bg-[#0d121b] border-t border-[#e7ebf3] dark:border-[#2a3447]">
+        <div class="max-w-[1024px] mx-auto text-center">
+          <p class="text-[#4c669a] dark:text-[#a1b3d1] text-sm">
+            © 2024 Hostel Complaint Management System
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      const room = localStorage.getItem("complaint_room") || "-";
+      const category = localStorage.getItem("complaint_category") || "-";
+      const description = localStorage.getItem("complaint_description") || "-";
+      const serverMsg = localStorage.getItem("complaint_server_message") || "-";
+
+      document.getElementById("roomOut").textContent = room;
+      document.getElementById("categoryOut").textContent = category;
+      document.getElementById("descOut").textContent = description;
+      document.getElementById("serverMsg").textContent = serverMsg;
+    </script>
+  </body>
+</html>

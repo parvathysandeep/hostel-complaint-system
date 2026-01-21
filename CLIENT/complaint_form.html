@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Submit Complaint - HostelCare</title>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 500, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+  </head>
+
+  <body class="bg-background-light dark:bg-background-dark text-[#0d121b] dark:text-white font-display antialiased">
+    <div class="relative flex min-h-screen flex-col overflow-x-hidden">
+      <!-- HEADER -->
+      <header
+        class="sticky top-0 z-50 w-full border-b border-solid border-[#e7ebf3] dark:border-[#2a3447]
+        bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-6 md:px-20 lg:px-40 py-4"
+      >
+        <div class="flex items-center justify-between">
+          <a href="index.html" class="flex items-center gap-3">
+            <div class="text-primary">
+              <span class="material-symbols-outlined text-3xl">apartment</span>
+            </div>
+            <h2 class="text-[#0d121b] dark:text-white text-xl font-bold leading-tight tracking-tight">
+              HostelCare
+            </h2>
+          </a>
+
+          <a
+            href="index.html"
+            class="text-[#4c669a] dark:text-[#a1b3d1] hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium"
+          >
+            Back to Home
+          </a>
+        </div>
+      </header>
+
+      <!-- MAIN -->
+      <main class="flex-1 px-6 md:px-20 lg:px-40 py-12 md:py-16">
+        <div class="max-w-[900px] mx-auto grid grid-cols-1 lg:grid-cols-5 gap-10">
+          <!-- LEFT INFO -->
+          <div class="lg:col-span-2 flex flex-col gap-6">
+            <div>
+              <h1 class="text-3xl md:text-4xl font-black tracking-tight leading-tight">
+                Submit a Complaint
+              </h1>
+              <p class="text-[#4c669a] dark:text-[#a1b3d1] mt-3 text-base md:text-lg leading-relaxed">
+                Fill in the complaint details below. Once submitted, you will get an instant confirmation message.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-white dark:bg-[#1e273a] border border-[#e7ebf3] dark:border-[#2a3447]">
+              <div class="flex items-start gap-3">
+                <div class="text-primary">
+                  <span class="material-symbols-outlined text-2xl">info</span>
+                </div>
+                <div>
+                  <p class="font-semibold">Tips for faster resolution</p>
+                  <p class="text-[#4c669a] dark:text-[#a1b3d1] text-sm mt-1 leading-relaxed">
+                    Keep it short and clear. Example: “Fan not working in Room 202” or “No water in washroom”.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FORM CARD -->
+          <div class="lg:col-span-3">
+            <div class="p-8 rounded-3xl bg-white dark:bg-[#1e273a] border border-[#e7ebf3] dark:border-[#2a3447] shadow-sm">
+              <form id="complaintForm" class="flex flex-col gap-6">
+                <!-- ROOM -->
+                <div>
+                  <label class="block text-sm font-semibold mb-2">Room Number</label>
+                  <div class="relative">
+                    <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[#4c669a] dark:text-[#a1b3d1]">
+                      meeting_room
+                    </span>
+                    <input
+                      id="room"
+                      type="text"
+                      placeholder="e.g., 202"
+                      class="w-full rounded-xl border border-[#e7ebf3] dark:border-[#2a3447]
+                      bg-[#f6f6f8] dark:bg-[#101622] pl-11 pr-4 py-3 text-base outline-none
+                      focus:ring-2 focus:ring-primary"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <!-- CATEGORY -->
+                <div>
+                  <label class="block text-sm font-semibold mb-2">Category</label>
+                  <div class="relative">
+                    <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[#4c669a] dark:text-[#a1b3d1]">
+                      category
+                    </span>
+                    <select
+                      id="category"
+                      class="w-full rounded-xl border border-[#e7ebf3] dark:border-[#2a3447]
+                      bg-[#f6f6f8] dark:bg-[#101622] pl-11 pr-4 py-3 text-base outline-none
+                      focus:ring-2 focus:ring-primary"
+                      required
+                    >
+                      <option value="Water">Water</option>
+                      <option value="Electricity">Electricity</option>
+                      <option value="Cleanliness">Cleanliness</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- DESCRIPTION -->
+                <div>
+                  <label class="block text-sm font-semibold mb-2">Complaint Description</label>
+                  <textarea
+                    id="description"
+                    rows="5"
+                    placeholder="Describe your issue clearly..."
+                    class="w-full rounded-xl border border-[#e7ebf3] dark:border-[#2a3447]
+                    bg-[#f6f6f8] dark:bg-[#101622] px-4 py-3 text-base outline-none
+                    focus:ring-2 focus:ring-primary"
+                    required
+                  ></textarea>
+                  <p class="text-xs text-[#4c669a] dark:text-[#a1b3d1] mt-2">
+                    Avoid using the “|” symbol in the description.
+                  </p>
+                </div>
+
+                <!-- STATUS MESSAGE -->
+                <div
+                  id="statusBox"
+                  class="hidden rounded-xl border px-4 py-3 text-sm"
+                ></div>
+
+                <!-- BUTTONS -->
+                <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                  <button
+                    id="submitBtn"
+                    type="submit"
+                    class="flex-1 flex items-center justify-center rounded-xl h-12 px-6
+                    bg-primary text-white font-bold shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all active:scale-95"
+                  >
+                    <span class="material-symbols-outlined mr-2">send</span>
+                    Submit Complaint
+                  </button>
+
+                  <button
+                    type="reset"
+                    class="flex-1 flex items-center justify-center rounded-xl h-12 px-6
+                    bg-[#e7ebf3] dark:bg-[#253047] text-[#0d121b] dark:text-white font-bold
+                    hover:opacity-90 transition-all"
+                  >
+                    <span class="material-symbols-outlined mr-2">refresh</span>
+                    Clear
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <p class="text-center text-[#4c669a] dark:text-[#a1b3d1] text-sm mt-6">
+              Your complaint will be sent to the server via Flask + Socket Programming.
+            </p>
+          </div>
+        </div>
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="px-6 md:px-20 lg:px-40 py-10 bg-white dark:bg-[#0d121b] border-t border-[#e7ebf3] dark:border-[#2a3447]">
+        <div class="max-w-[1024px] mx-auto text-center">
+          <p class="text-[#4c669a] dark:text-[#a1b3d1] text-sm">
+            © 2024 Hostel Complaint Management System
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      const form = document.getElementById("complaintForm");
+      const statusBox = document.getElementById("statusBox");
+      const submitBtn = document.getElementById("submitBtn");
+
+      function showStatus(type, message) {
+        statusBox.classList.remove("hidden");
+
+        // reset classes
+        statusBox.className = "rounded-xl border px-4 py-3 text-sm";
+
+        if (type === "success") {
+          statusBox.classList.add("border-green-200", "bg-green-50", "text-green-700");
+        } else if (type === "error") {
+          statusBox.classList.add("border-red-200", "bg-red-50", "text-red-700");
+        } else {
+          statusBox.classList.add("border-[#e7ebf3]", "bg-white");
+        }
+
+        statusBox.textContent = message;
+      }
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        const room = document.getElementById("room").value.trim();
+        const category = document.getElementById("category").value;
+        const description = document.getElementById("description").value.trim();
+
+        if (!room || !description) {
+          showStatus("error", "All fields are required.");
+          return;
+        }
+
+        if (description.includes("|")) {
+          showStatus("error", 'Please avoid using "|" in description.');
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.classList.add("opacity-70", "cursor-not-allowed");
+        showStatus("info", "Submitting your complaint...");
+
+        try {
+          const res = await fetch("http://127.0.0.1:8000/submit-complaint", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify({ room, category, description }),
+          });
+
+          const result = await res.json();
+
+          if (res.ok && result.status === "success") {
+            // Store details for confirmation page
+            localStorage.setItem("complaint_room", room);
+            localStorage.setItem("complaint_category", category);
+            localStorage.setItem("complaint_description", description);
+            localStorage.setItem("complaint_server_message", result.message);
+
+            window.location.href = "confirmation.html";
+          } else {
+            showStatus("error", result.message || "Something went wrong.");
+          }
+        } catch (err) {
+          showStatus("error", "Server connection failed. Make sure Flask is running on port 8000.");
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.classList.remove("opacity-70", "cursor-not-allowed");
+        }
+      });
+    </script>
+  </body>
+</html>

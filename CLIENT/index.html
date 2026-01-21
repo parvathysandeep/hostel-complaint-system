@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Hostel Complaint System - Home</title>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+  </head>
+
+  <body class="bg-background-light dark:bg-background-dark text-[#0d121b] dark:text-white font-display antialiased">
+    <div class="relative flex min-h-screen flex-col overflow-x-hidden">
+      <!-- HEADER -->
+      <header
+        class="sticky top-0 z-50 w-full border-b border-solid border-[#e7ebf3] dark:border-[#2a3447]
+        bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-6 md:px-20 lg:px-40 py-4"
+      >
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <div class="text-primary">
+              <span class="material-symbols-outlined text-3xl">apartment</span>
+            </div>
+            <h2 class="text-[#0d121b] dark:text-white text-xl font-bold leading-tight tracking-tight">
+              HostelCare
+            </h2>
+          </div>
+
+          <nav class="hidden md:flex items-center gap-8">
+            <a
+              class="text-[#4c669a] dark:text-[#a1b3d1] hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium"
+              href="#how-it-works"
+            >
+              How it works
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="flex-1">
+        <!-- HERO SECTION -->
+        <section class="px-6 md:px-20 lg:px-40 py-16 md:py-32">
+          <div class="max-w-[1024px] mx-auto flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+            <div class="flex-1 flex flex-col gap-8 text-left">
+              <div class="flex flex-col gap-4">
+                <h1 class="text-[#0d121b] dark:text-white text-4xl md:text-5xl lg:text-6xl font-black leading-[1.1] tracking-tight">
+                  Hostel Complaints <br /> Made Simple.
+                </h1>
+                <p class="text-[#4c669a] dark:text-[#a1b3d1] text-lg md:text-xl font-normal leading-relaxed max-w-[520px]">
+                  Submit your hostel maintenance complaints easily. Get quick confirmation after submission.
+                </p>
+              </div>
+
+              <div class="flex flex-wrap gap-4">
+                <a
+                  href="complaint_form.html"
+                  class="flex min-w-[210px] cursor-pointer items-center justify-center rounded-xl h-14 px-6
+                  bg-primary text-white text-lg font-bold shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all"
+                >
+                  <span class="material-symbols-outlined mr-2">add_circle</span>
+                  Submit a Complaint
+                </a>
+              </div>
+
+              <p class="text-[#4c669a] dark:text-[#a1b3d1] text-sm">
+                Tip: Mention the room number clearly and explain the issue in 1–2 lines.
+              </p>
+            </div>
+
+            <div class="flex-1 w-full">
+              <div
+                class="relative w-full aspect-square md:aspect-auto md:h-[500px] rounded-3xl overflow-hidden shadow-2xl
+                bg-gradient-to-br from-primary/10 to-primary/5"
+              >
+                <div
+                  class="absolute inset-0 bg-cover bg-center opacity-90 dark:opacity-80"
+                  style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_HVMWdk6fKzdrEHv28z5mF1zztaPPhfCoRaWA--TohvLtE1fBih_ATtgD7IZfFsRyoZbXAz0Uc-oMPzpcwu8y2m5A5l_kbGBHPUhwibNNTTL_B-Tdy9Z9eoC9_9_NTY2Cd0Yg2md16qv4BEO_56NlRts0cUTbqNtWqGuig3cXZZNCoPZMjbPU6e01DB1da0hgTcQp3cRo3gSM-DynlyFrNVyhkun23Rdf1h-cPyChO_lDFfIuJ-VPJV4xMw1OVaMR5AuYQT_ir_t6");'
+                ></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-background-light/40 dark:from-background-dark/40 to-transparent"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section
+          class="bg-white/50 dark:bg-white/5 px-6 md:px-20 lg:px-40 py-20 border-t border-[#e7ebf3] dark:border-[#2a3447]"
+          id="how-it-works"
+        >
+          <div class="max-w-[1024px] mx-auto flex flex-col gap-16">
+            <div class="text-center flex flex-col gap-4">
+              <h2 class="text-[#0d121b] dark:text-white text-3xl md:text-4xl font-bold tracking-tight">
+                How it works
+              </h2>
+              <p class="text-[#4c669a] dark:text-[#a1b3d1] text-lg max-w-[650px] mx-auto">
+                Just fill the complaint form and receive confirmation instantly.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div
+                class="flex flex-col gap-6 p-8 rounded-2xl bg-white dark:bg-[#1e273a] border border-[#e7ebf3] dark:border-[#2a3447]
+                shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div class="flex items-center justify-center size-12 rounded-xl bg-primary/10 text-primary">
+                  <span class="material-symbols-outlined text-2xl">edit_note</span>
+                </div>
+                <div class="flex flex-col gap-3">
+                  <h3 class="text-[#0d121b] dark:text-white text-xl font-bold">1. Fill Form</h3>
+                  <p class="text-[#4c669a] dark:text-[#a1b3d1] text-base leading-relaxed">
+                    Enter your room number, issue category, and complaint description.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="flex flex-col gap-6 p-8 rounded-2xl bg-white dark:bg-[#1e273a] border border-[#e7ebf3] dark:border-[#2a3447]
+                shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div class="flex items-center justify-center size-12 rounded-xl bg-primary/10 text-primary">
+                  <span class="material-symbols-outlined text-2xl">send</span>
+                </div>
+                <div class="flex flex-col gap-3">
+                  <h3 class="text-[#0d121b] dark:text-white text-xl font-bold">2. Submit</h3>
+                  <p class="text-[#4c669a] dark:text-[#a1b3d1] text-base leading-relaxed">
+                    Your complaint is sent to the system through socket communication.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="flex flex-col gap-6 p-8 rounded-2xl bg-white dark:bg-[#1e273a] border border-[#e7ebf3] dark:border-[#2a3447]
+                shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div class="flex items-center justify-center size-12 rounded-xl bg-primary/10 text-primary">
+                  <span class="material-symbols-outlined text-2xl">task_alt</span>
+                </div>
+                <div class="flex flex-col gap-3">
+                  <h3 class="text-[#0d121b] dark:text-white text-xl font-bold">3. Confirmation</h3>
+                  <p class="text-[#4c669a] dark:text-[#a1b3d1] text-base leading-relaxed">
+                    You get a confirmation message once the complaint is received successfully.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- SIMPLE FOOTER -->
+      <footer class="px-6 md:px-20 lg:px-40 py-10 bg-white dark:bg-[#0d121b] border-t border-[#e7ebf3] dark:border-[#2a3447]">
+        <div class="max-w-[1024px] mx-auto text-center">
+          <p class="text-[#4c669a] dark:text-[#a1b3d1] text-sm">
+            © 2024 Hostel Complaint Management System. Built using HTML + Flask + Socket Programming.
+          </p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
